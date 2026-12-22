@@ -1,7 +1,7 @@
 from typing import Tuple
 import torch
 from torch.utils.data import DataLoader, Subset
-from torchvision import datasets, transforms
+from torchvision import datasets, transforms # type: ignore
 
 
 def prepare_data(
